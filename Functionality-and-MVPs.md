@@ -1,3 +1,3 @@
 ## Functionality and MVPs
 
-In Defend my Food, the user must place his pieces on the board with a drag'n drop functionality. The user must place them in an area where they feel would be best to defend their food. When a bad guy comes within a 125px distance of the users piece on either side, the piece will start to shoot towards the bad guy. After being hit by 3 shots, the bad guy will be destroyed and evaporate.
+In Defend my Food, the user must place his pieces on the board with a single click of the mouse. The user must place them in an area where they feel would be best to defend their food. The piece will shoot in a randomized order, hoping to hit the "bad guys." After taking away all the life point of a "bad guy," it will evaporate.
